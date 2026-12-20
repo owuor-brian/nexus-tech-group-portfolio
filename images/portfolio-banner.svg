@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480" role="img" aria-label="Illustration of a code editor window showing lines of HTML, beside the group name Nexus Tech">
+    <title>Nexus Tech Group Portfolio</title>
+
+    <!-- Background, in the same navy as the site header -->
+    <rect width="960" height="480" fill="#14284b"/>
+
+    <!-- Faint grid, suggesting a screen -->
+    <g stroke="#ffffff" stroke-width="1" opacity="0.05">
+        <path d="M0 120h960M0 240h960M0 360h960"/>
+        <path d="M120 0v480M240 0v480M360 0v480M480 0v480M600 0v480M720 0v480M840 0v480"/>
+    </g>
+
+    <!-- Editor window -->
+    <rect x="60" y="80" width="500" height="320" rx="14" fill="#f6f8fb"/>
+
+    <!-- Title bar -->
+    <path d="M60 94a14 14 0 0 1 14-14h472a14 14 0 0 1 14 14v30H60z" fill="#dde4ee"/>
+    <circle cx="86" cy="102" r="6" fill="#e06c62"/>
+    <circle cx="108" cy="102" r="6" fill="#e8bf63"/>
+    <circle cx="130" cy="102" r="6" fill="#7bbf79"/>
+    <rect x="152" y="95" width="120" height="14" rx="7" fill="#c3ccda"/>
+
+    <!-- Lines of "code": indentation shows nesting, colours show tags and text -->
+    <g rx="5">
+        <rect x="92"  y="152" width="150" height="11" rx="5.5" fill="#14284b"/>
+        <rect x="92"  y="178" width="104" height="11" rx="5.5" fill="#2b8ca6"/>
+        <rect x="116" y="204" width="188" height="11" rx="5.5" fill="#9aa7bd"/>
+        <rect x="116" y="230" width="136" height="11" rx="5.5" fill="#9aa7bd"/>
+        <rect x="92"  y="256" width="128" height="11" rx="5.5" fill="#2b8ca6"/>
+        <rect x="116" y="282" width="210" height="11" rx="5.5" fill="#9aa7bd"/>
+        <rect x="140" y="308" width="166" height="11" rx="5.5" fill="#c8512f"/>
+        <rect x="116" y="334" width="118" height="11" rx="5.5" fill="#9aa7bd"/>
+        <rect x="92"  y="360" width="142" height="11" rx="5.5" fill="#14284b"/>
+    </g>
+
+    <!-- Group name and what the site is -->
+    <text x="620" y="196" font-family="Segoe UI, Arial, Helvetica, sans-serif"
+          font-size="52" font-weight="bold" fill="#ffffff">Nexus Tech</text>
+    <text x="622" y="240" font-family="Segoe UI, Arial, Helvetica, sans-serif"
+          font-size="25" fill="#9fd4e0">Group Portfolio</text>
+
+    <!-- Underline -->
+    <rect x="622" y="262" width="210" height="4" rx="2" fill="#2b8ca6"/>
+
+    <text x="622" y="306" font-family="Segoe UI, Arial, Helvetica, sans-serif"
+          font-size="19" fill="#c3ccda">IT students at Multimedia</text>
+    <text x="622" y="332" font-family="Segoe UI, Arial, Helvetica, sans-serif"
+          font-size="19" fill="#c3ccda">University of Kenya</text>
+
+    <text x="622" y="382" font-family="Consolas, Courier New, monospace"
+          font-size="20" fill="#7fc8d8">&lt;html&gt; &#183; CSS &#183; SEO</text>
+</svg>

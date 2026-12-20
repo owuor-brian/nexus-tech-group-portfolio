@@ -1,0 +1,197 @@
+/* Colours: navy blue #14284b, white #ffffff, light grey #f0f2f5 */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #222222;
+    background-color: #f0f2f5;
+    overflow-wrap: break-word;
+}
+
+/* Header and navigation */
+header {
+    padding: 24px 16px;
+    text-align: center;
+    color: #ffffff;
+    background-color: #14284b;
+}
+
+header p {
+    margin: 0;
+}
+
+.site-title {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+nav {
+    background-color: #ffffff;
+    border-bottom: 3px solid #14284b;
+    /* Keep the menu visible at the top of the window while the page scrolls. */
+    position: sticky;
+    top: 0;
+    /* Sit above the page content so text scrolls underneath, not over. */
+    z-index: 10;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+nav a {
+    display: block;
+    padding: 12px 16px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* The link being pointed at, and the link of the current page */
+nav a:hover,
+nav a[aria-current="page"] {
+    color: #ffffff;
+    background-color: #14284b;
+}
+
+/* Main content */
+main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+section {
+    margin-bottom: 20px;
+    padding: 8px 24px 16px;
+    background-color: #ffffff;
+    border: 1px solid #d5d9e0;
+}
+
+h1,
+h2,
+h3,
+a {
+    color: #14284b;
+}
+
+h3 {
+    margin-bottom: 4px;
+}
+
+h3 + p,
+h3 + ul {
+    margin-top: 0;
+}
+
+/* Images shrink to fit small screens */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+address {
+    font-style: normal;
+}
+
+/* Group members: photo beside the biography */
+.member {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    padding-top: 24px;
+}
+
+.member img {
+    width: 200px;
+    height: 200px;
+    /* Crop the photo to a square instead of squashing it, so every
+       member's picture is the same size whatever shape it was taken in. */
+    object-fit: cover;
+    /* Faces usually sit near the top of a portrait photo. */
+    object-position: center 20%;
+}
+
+/* One photo has the face to the right of centre. */
+.member img.photo-right {
+    object-position: 70% 25%;
+}
+
+.member div {
+    flex: 1;
+}
+
+.member h2 {
+    margin-top: 0;
+}
+
+/* Skills table */
+.table-scroll {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+caption {
+    padding-bottom: 8px;
+    text-align: left;
+}
+
+th,
+td {
+    padding: 8px;
+    text-align: left;
+    border: 1px solid #d5d9e0;
+}
+
+thead th {
+    color: #ffffff;
+    background-color: #14284b;
+}
+
+/* Footer */
+footer {
+    padding: 16px;
+    text-align: center;
+    color: #ffffff;
+    background-color: #14284b;
+}
+
+footer a {
+    color: #ffffff;
+}
+
+/* Phones and small tablets */
+@media (max-width: 600px) {
+    /* On a phone the menu stacks into six rows, which would cover most of the
+       screen if it stayed fixed, so it scrolls away with the page instead. */
+    nav {
+        position: static;
+    }
+
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    section {
+        padding: 8px 16px 16px;
+    }
+
+    .member {
+        flex-direction: column;
+        padding-top: 16px;
+    }
+}
