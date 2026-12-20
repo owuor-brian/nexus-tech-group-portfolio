@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Replace https://example.com with the real domain if the site is published -->
+<!-- Published with GitHub Pages at https://owuor-brian.github.io/nexus-tech-group-portfolio/ -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
-        <loc>https://example.com/index.html</loc>
+        <loc>https://owuor-brian.github.io/nexus-tech-group-portfolio/index.html</loc>
     </url>
     <url>
-        <loc>https://example.com/about.html</loc>
+        <loc>https://owuor-brian.github.io/nexus-tech-group-portfolio/about.html</loc>
     </url>
     <url>
-        <loc>https://example.com/members.html</loc>
+        <loc>https://owuor-brian.github.io/nexus-tech-group-portfolio/members.html</loc>
     </url>
     <url>
-        <loc>https://example.com/skills.html</loc>
+        <loc>https://owuor-brian.github.io/nexus-tech-group-portfolio/skills.html</loc>
     </url>
     <url>
-        <loc>https://example.com/projects.html</loc>
+        <loc>https://owuor-brian.github.io/nexus-tech-group-portfolio/projects.html</loc>
     </url>
     <url>
-        <loc>https://example.com/contact.html</loc>
+        <loc>https://owuor-brian.github.io/nexus-tech-group-portfolio/contact.html</loc>
     </url>
 </urlset>
